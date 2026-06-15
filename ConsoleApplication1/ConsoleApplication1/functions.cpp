@@ -237,7 +237,7 @@ void Menu_1_InputLayout()
             LastStage = MyPlayerInfo.CurrentStage;
             LastScore = MyPlayerInfo.CurrentScore;
             GameType = "자원캐기";
-
+            MainMenu();
         }
 
     }
