@@ -1,0 +1,13 @@
+﻿################################################################################
+# 이 .gitignore 파일은 Microsoft(R) Visual Studio에서 자동으로 만들어졌습니다.
+################################################################################
+
+/.vs/test/v17/.wsuo
+/.vs/test/v17/DocumentLayout.json
+/.vs/VSWorkspaceState.json
+/ConsoleApplication1/.vs/ConsoleApplication1/FileContentIndex/b9c8dadd-c0fb-4a6a-bcb8-963249c27d9e.vsidx
+/ConsoleApplication1/.vs/ConsoleApplication1/v17/ipch/AutoPCH/ea01fc6c400888af/CONSOLEAPPLICATION1.ipch
+/ConsoleApplication1/.vs/ConsoleApplication1/v17/Browse.VC.db
+/ConsoleApplication1/.vs/ConsoleApplication1/v17/Browse.VC.db-shm
+/ConsoleApplication1/.vs/ConsoleApplication1/v17/Browse.VC.db-wal
+/ConsoleApplication1/.vs/ConsoleApplication1/v17/Browse.VC.opendb
